@@ -1,4 +1,3 @@
-Markdown
 # OracleHRManager｜C# WinForms + Oracle PL/SQL 人事薪資管理系統
 
 以 C# (.NET WinForms) 串接 Oracle 資料庫的人事薪資管理工具，實作參數化安全查詢、呼叫 Oracle PL/SQL Package Function 進行薪資異動，並於前端精準攔截資料庫 Trigger 自訂業務邏輯錯誤。
